@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Motion &amp; Interaction Designer — Portfolio</title>
+  <meta name="description" content="Interactive portfolio of a motion & UX designer. Fly the paper plane." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+      "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <div id="plane" aria-hidden="true">
+    <img class="pose pose-face" src="assets/ZUwwwoYm-plane20facedither.png" alt="" width="96" height="96" />
+    <img class="pose pose-30" src="assets/2WEjXrDq-plane2030ddither.png" alt="" width="96" height="96" />
+    <img class="pose pose-60" src="assets/F8lmL0QN-plane2060ddither.png" alt="" width="96" height="96" />
+  </div>
+
+  <header class="topbar">
+    <span class="brand" translate="no">PAPER&nbsp;/&nbsp;PORTFOLIO</span>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">Dark&nbsp;mode</button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="sticker" data-depth="30" aria-hidden="true">
+          <svg viewBox="0 0 120 120" role="img" aria-label="Sticker portrait">
+            <circle cx="60" cy="60" r="56" fill="var(--accent)" stroke="var(--ink)" stroke-width="3" stroke-dasharray="6 4" />
+            <circle cx="60" cy="52" r="24" fill="var(--paper)" stroke="var(--ink)" stroke-width="3" />
+            <rect x="40" y="80" width="40" height="26" rx="10" fill="var(--primary)" stroke="var(--ink)" stroke-width="3" />
+            <circle cx="52" cy="50" r="3" fill="var(--ink)" />
+            <circle cx="68" cy="50" r="3" fill="var(--ink)" />
+            <path d="M52 60 Q60 66 68 60" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <h1 class="hero-title">Motion &amp;<br />interaction<br />designer</h1>
+
+        <div class="intro-card" data-depth="60" data-solid>
+          <p class="intro-label">Now showing</p>
+          <p class="intro-text" id="intro-text">Insert another generic way to introduce a motion and interaction designer</p>
+          <button id="remix" type="button">Remix intro</button>
+        </div>
+
+        <p class="hero-hint">Move your pointer — the paper plane flies with you.<br />Arrow keys / WASD also work. Solid cards make it bounce.</p>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <h2 class="section-title">Selected work</h2>
+      <div class="work-grid">
+        <article class="card card-lg" data-depth="40" data-solid tabindex="0">
+          <h3>Orbit OS</h3>
+          <p>Motion system for a dashboard — 120+ choreographed states.</p>
+          <span class="tag">Motion system</span>
+        </article>
+        <article class="card card-sm" data-depth="70" tabindex="0">
+          <h3>Ink Ledger</h3>
+          <p>Hover-reveal dither illustrations.</p>
+          <span class="tag">Interactive</span>
+        </article>
+        <article class="card card-md" data-depth="55" data-solid tabindex="0">
+          <h3>Cloudline</h3>
+          <p>Scroll-driven sky parallax.</p>
+          <span class="tag">Scroll</span>
+        </article>
+        <article class="card card-sm" data-depth="35" tabindex="0">
+          <h3>Paper UI</h3>
+          <p>Prototyping kit.</p>
+          <span class="tag">UI kit</span>
+        </article>
+        <article class="card card-xl" data-depth="65" data-solid tabindex="0">
+          <h3>Drift Type</h3>
+          <p>Kinetic typography engine reacting to cursor velocity.</p>
+          <span class="tag">Type in motion</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">About me</h2>
+      <div class="about-inner">
+        <figure class="portrait" id="portrait" data-depth="50">
+          <img class="portrait-original" src="assets/portrait.svg" alt="Portrait of the designer" width="320" height="400" />
+          <div class="portrait-dither" aria-hidden="true"></div>
+          <figcaption>Hover to reveal the original</figcaption>
+        </figure>
+        <div class="about-copy" data-depth="45">
+          <p>I design interfaces that move with intent — motion as a material, not a garnish. Five years shipping product UI, brand moments and playful interactions for studios and startups.</p>
+          <p>Previously: interaction design at a SaaS studio, freelance motion for indie games. Based in Paris, working worldwide.</p>
+          <a class="cv-link" href="assets/cv.pdf" download>Download my CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <canvas id="grass" aria-hidden="true"></canvas>
+    <div class="footer-inner">
+      <p class="footer-title">Let's make something that moves.</p>
+      <p><a href="mailto:hello@example.com">hello@example.com</a> · <a href="#hero">Back to the sky</a></p>
+      <p class="footer-note">© 2025 — Paper plane included. No cookies, just dither.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
